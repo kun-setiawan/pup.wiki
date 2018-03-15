@@ -1,10 +1,10 @@
 # List of all contained component
 
 - Header
-	- HeaderNav
-	- HeaderMsg
-	- HeaderNotif
-	- HeaderTask
+	- HeaderNav (done: kun)
+	- HeaderMsg (done: kun)
+	- HeaderNotif (done: kun)
+	- HeaderTask (done: kun)
 	- HeaderProfile
 	- HeaderSettingGeneral
 	- HeaderSettingActivity
@@ -21,8 +21,8 @@
 	- BreadcrumbSimple
 
 - Table
-	- Table Simple
-	- Table Data
+	- Table Simple (done: kun)
+	- Table Data (done: kun)
 	- Table Item
 
 - BlockDescription
@@ -33,10 +33,10 @@
 	- SliderHorizontal
 
 - Box
-	- BoxInfo
-	- BoxSmall
-	- BoxRemoveable
-	- BoxCollapseable
+	- BoxInfo (done: phil)
+	- BoxSmall (done: phil)
+	- BoxRemoveable (done: phil)
+	- BoxCollapseable (done: phil)
 
 - Chat
 	- ChatDirect
