@@ -80,7 +80,7 @@
 	- AccordionSimple
 
 - Carousel
-	- CarouselSimple
+	- CarouselSimple (static: phil)
 
 - Alert 
 	- AlertSimple (static: phil)
