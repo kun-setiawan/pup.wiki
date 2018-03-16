@@ -1,10 +1,20 @@
+# Component changes
+- Table.Table Item -> List.ListToDo
+
+# Progression Legend
+- *empty		: not started
+- static 		: static page only implementation
+- jsonify		: page data required is being supplied in json form
+- scriptify		: all javascript function are being included
+- done			: all progress are confirmed
+
 # List of all contained component
 
 - Header
-	- HeaderNav (done: kun)
-	- HeaderMsg (done: kun)
-	- HeaderNotif (done: kun)
-	- HeaderTask (done: kun)
+	- HeaderNav (static: kun)
+	- HeaderMsg (static: kun)
+	- HeaderNotif (static: kun)
+	- HeaderTask (static: kun)
 	- HeaderProfile
 	- HeaderSettingGeneral
 	- HeaderSettingActivity
@@ -35,15 +45,16 @@
 - Box
 	- BoxInfo (done: phil)
 	- BoxSmall (done: phil)
-	- BoxRemoveable (done: phil)
-	- BoxCollapseable (done: phil)
+	- BoxRemoveable (jsonify: phil)
+	- BoxCollapseable (jsonify: phil)
 
 - Chat
 	- ChatDirect
 	- ChatGroup
 
 - List
-	-ListItem
+	- ListItem
+	- ListToDo (static: kun)
 
 - Tab
 	- TabCustom
@@ -72,10 +83,10 @@
 	- CarouselSimple
 
 - Alert 
-	- AlertSimple
+	- AlertSimple (static: phil)
 
 - Callout
-	- CalloutSimple
+	- CalloutSimple (static: phil)
 
 - Activity
 	- ActivityItemText
