@@ -33,7 +33,6 @@
 - Table
 	- Table Simple (done: kun)
 	- Table Data (done: kun)
-	- Table Item
 
 - BlockDescription
 	- BlockDescription
