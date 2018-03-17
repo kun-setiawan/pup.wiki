@@ -105,3 +105,120 @@
 	- MailNav
 	- MailInbox
 	- MailContent
+
+# Task Schedule
+
+14-03-2018
+
+    - Header (kun)
+        - HeaderNav
+        - HeaderMsg
+        - HeaderNotif
+        - HeaderTask
+
+    - Table (kun)
+        - Table Simple
+        - Table Data
+        - Table Item
+
+    - Box (phil)
+        - BoxInfo
+        - BoxSmall
+        - BoxRemoveable
+        - BoxCollapseable
+
+15-03-2018
+
+    - Header (kun)
+        - HeaderProfile
+        - HeaderSettingGeneral
+        - HeaderSettingActivity
+
+    - Carousel (phil)
+        - CarouselSimple
+
+16-03-2018
+
+    - Sidebar (kun)
+        - SidebarProfile
+        - SidebarSearch
+        - SidebarNav
+
+    - Breadcrumb (phil)
+        - BreadcrumbSimple
+
+    - Footer (phil)
+        - FooterSimple
+
+    - Alert (phil)
+        - AlertSimple
+
+    - Callout (phil)
+        - CalloutSimple
+
+17-03-2018
+
+    - Chat (kun)
+        - ChatDirect
+        - ChatGroup
+
+    - BlockDescription (kun)
+        - BlockDescription
+
+    - Accordion (phil)
+        - AccordionSimple
+
+    - List (phil)
+        -ListItem
+
+
+    - Slider (phil)
+        - SliderVertical
+        - SliderHorizontal
+
+19-03-2018
+
+    - Social (kun)
+        - SocialProfileVertical
+        - SocialProfileHorizontal
+        - SocialProfileList
+
+    - Activity (kun)
+        - ActivityItemText
+        - ActivityItemImage
+
+    - Tab (phil)
+        - TabCustom
+
+    - ProgressBar (phil)
+        - ProgressBarHorizontal
+        - ProgressBarVertical
+
+    - Calendar (phil)
+         - CalendarSmall
+         - CalendarFull
+
+20-03-2018
+
+    - Invoice (kun)
+        - InvoiceSimple
+
+    - Mail (kun)
+        - MailCompose
+        - MailNav
+        - MailInbox
+        - MailContent
+
+    - Timeline (phil)
+        - TimelineDate
+        - TimelineItemText
+        - TimelineItemImage
+        - TimelineItemVideo
+
+    - WorldMap (phil)
+        - WorldMapCalendar
+        - WorldMapMarked
+
+21-03-2018
+
+    - recap and recheck all components
