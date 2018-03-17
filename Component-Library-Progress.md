@@ -16,15 +16,15 @@
 	- HeaderNotif (static: kun)
 	- HeaderTask (static: kun)
 	- HeaderProfile (static: kun)
-	- HeaderSettingGeneral (static: kun)
-	- HeaderSettingActivity (static: kun)
+	- HeaderSettingGeneral (done: kun)
+	- HeaderSettingActivity (done: kun)
 
 - Footer
 	- FooterSimple
 
 - Sidebar
-	- SidebarProfile (static: kun)
-	- SidebarSearch (static: kun)
+	- SidebarProfile (done: kun)
+	- SidebarSearch (done: kun)
 	- SidebarNav (static: kun)
 
 - Breadcrumb
