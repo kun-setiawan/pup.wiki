@@ -12,10 +12,10 @@
 
 - Header
 	- HeaderNav (static: kun)
-	- HeaderMsg (static: kun)
-	- HeaderNotif (static: kun)
-	- HeaderTask (static: kun)
-	- HeaderProfile (static: kun)
+	- HeaderMsg (done: kun)
+	- HeaderNotif (done: kun)
+	- HeaderTask (done: kun)
+	- HeaderProfile (done: kun)
 	- HeaderSettingGeneral (done: kun)
 	- HeaderSettingActivity (done: kun)
 
