@@ -1,5 +1,6 @@
 # Component changes
 - Table.Table Item -> List.ListToDo
+- BlockDescription -> Block
 
 # Progression Legend
 - *empty		: not started
