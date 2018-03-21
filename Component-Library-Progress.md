@@ -48,8 +48,8 @@
 	- BoxCollapseable (jsonify: phil)
 
 - Chat
-	- ChatDirect
-	- ChatGroup
+	- ChatDirect (static: kun)
+	- ChatGroup (static: kun)
 
 - List
 	- ListItem
@@ -71,9 +71,9 @@
 	- WorldMapMarked
 
 - Social
-	- SocialProfileVertical
-	- SocialProfileHorizontal
-	- SocialProfileList
+	- SocialProfileVertical (static: kun)
+	- SocialProfileHorizontal (static: kun)
+	- SocialProfileList (static: kun)
 
 - Accordion
 	- AccordionSimple
