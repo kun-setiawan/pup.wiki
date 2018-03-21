@@ -1,5 +1,5 @@
 # Component changes
-- Table.Table Item -> List.ListToDo
+- Table.TableItem -> List.ListToDo
 - BlockDescription -> Block
 
 # Progression Legend
@@ -34,6 +34,7 @@
 - Table
 	- Table Simple (done: kun)
 	- Table Data (done: kun)
+	- Table Item (done: kun)
 
 - BlockDescription
 	- BlockDescription
