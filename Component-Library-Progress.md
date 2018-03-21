@@ -21,7 +21,7 @@
 	- HeaderSettingActivity (done: kun)
 
 - Footer
-	- FooterSimple
+	- FooterSimple (static: kun)
 
 - Sidebar
 	- SidebarProfile (done: kun)
@@ -29,15 +29,15 @@
 	- SidebarNav (static: kun)
 
 - Breadcrumb
-	- BreadcrumbSimple
+	- BreadcrumbSimple (static: kun)
 
 - Table
 	- Table Simple (done: kun)
 	- Table Data (done: kun)
-	- Table Item (done: kun)
+	- Table Item (static: kun)
 
 - BlockDescription
-	- BlockDescription
+	- BlockDescription (static: kun)
 
 - Slider
 	- SliderVertical
@@ -54,7 +54,7 @@
 	- ChatGroup (static: kun)
 
 - List
-	- ListItem
+	- ListItem (static: kun)
 	- ListToDo (static: kun)
 
 - Tab
