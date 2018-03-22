@@ -1,5 +1,6 @@
 # Component changes
 - Table.TableItem -> List.ListToDo
+- (add new) -> Table.TableItem
 - BlockDescription -> Block
 
 # Progression Legend
