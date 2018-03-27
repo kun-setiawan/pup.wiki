@@ -38,17 +38,17 @@
 	- Table Item (static: kun)
 
 - BlockDescription
-	- BlockDescription (static: kun)
+	- BlockDescription (done: kun)
 
 - Slider
 	- SliderVertical
 	- SliderHorizontal
 
 - Box
-	- BoxInfo (done: phil)
-	- BoxSmall (done: phil)
-	- BoxRemoveable (jsonify: phil)
-	- BoxCollapseable (jsonify: phil)
+	- BoxInfo (done: kun)
+	- BoxSmall (done: kun)
+	- BoxRemoveable (done: kun)
+	- BoxCollapseable (done: kun)
 
 - Chat
 	- ChatDirect (static: kun)
@@ -85,10 +85,10 @@
 	- CarouselSimple (static: phil)
 
 - Alert 
-	- AlertSimple (static: phil)
+	- AlertSimple (done: kun)
 
 - Callout
-	- CalloutSimple (static: phil)
+	- CalloutSimple (done: kun)
 
 - Activity
 	- ActivityItemText
